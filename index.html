@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> A Solo 21</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="body">
+      <h3>PROGRESS</h3>
+      <div class="heads">
+          <div class="lvl">
+              LEVEL:
+              <span id="lvl">
+                  1
+              </span>
+          </div>
+          <div class="hp">
+              HP:
+              <span id="hp">
+                  100
+              </span>
+          </div>
+          <div class="gold">
+              GOLD:
+              <span id="gold">
+                  0
+              </span>
+          </div>
+          <div class="exp">
+              EXP:
+              <span id="exp">
+                  0
+              </span>
+          </div>
+		  <div class="shadows">
+              SHADOWS:
+              <span id="shadows">
+                  0
+              </span>
+          </div>
+		  <div class="souls">
+              SOULS:
+              <span id="souls">
+                  0
+              </span>
+          </div>
+      </div>
+      <h3>STATS</h3>
+      <div class="headers">
+          <div class="str">
+              STR:
+              <span id="str">
+                  10
+              </span>
+          </div>
+          <div class="agi">
+              AGI:
+              <span id="agi">
+                  10
+              </span>
+          </div>
+          <div class="vit">
+              VIT:
+              <span id="vit">
+                  10
+              </span>
+          </div>
+          <div class="sen">
+              SEN:
+              <span id="sen">
+                  10
+              </span>
+          </div>
+          <div class="int">
+              INT:
+              <span id="int">
+                  10
+              </span>
+          </div>
+          <div class="mp">
+              MP:
+              <span id="mp">
+                  100
+              </span>
+          </div>
+      </div>
+      <h3>ITEMS</h3>
+      <div class="items">
+          <button onclick="shops()">
+          SHOP
+      </button>
+      <button onclick="stores()">
+          STORE
+      </button>
+       <button onclick="heal()">
+              Heal +50HP
+          </button>
+		  <button onclick="extract()">
+              Arise Shadows
+          </button>
+      </div>
+      <div class="shoparea" id="shoparea">
+          <div class="shophead">
+              <h3>SHOP </h3>
+              <button onclick="canShop()">
+                  ×
+              </button>
+          </div>
+          <div class="shop" id="shop">
+          
+      </div>
+      </div>
+      <div class="storearea" id="storearea">
+          <div class="storehead">
+              <h3>INVENTORY </h3>
+              <button onclick="canStore()">
+                  ×
+              </button>
+          </div>
+          <div class="store" id="store">
+          Empty 
+          </div>
+      </div>
+      <h3>GATES</h3>
+      <div class="gates">
+          <button onclick="gate('E')">
+              Enter E-Rank Gate
+          </button>
+		  <button onclick="gate('D')">
+              Enter D-Rank Gate
+          </button>
+		  <button onclick="gate('C')">
+              Enter C-Rank Gate
+          </button>
+		  <button onclick="gate('B')">
+              Enter B-Rank Gate
+          </button>
+		  <button onclick="gate('A')">
+              Enter A-Rank Gate
+          </button>
+		  <button onclick="gate('S')">
+              Enter S-Rank Gate
+          </button>
+      </div>
+      </div>
+      <h3>LOGS</h3>
+      <div class="log" id="log">
+          <ul id="logs"></ul>
+      </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

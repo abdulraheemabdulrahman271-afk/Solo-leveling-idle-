@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Consolas',Monospace;
+}
+body{
+    background-color: black;
+    border: 1.5px blue solid;
+    color: white;
+}
+h3{
+    text-align: center;
+    padding: 2px;
+}
+.heads{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: auto;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.65em;
+    border: 1.5px blue solid;
+    margin: 9px;
+    border-radius: 5px;
+}
+.heads div{
+    border: 1.2px blue solid;
+    padding: 2px;
+}
+.headers{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: auto;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.65em;
+    border: 1.5px blue solid;
+    margin: 9px;
+    border-radius: 5px;
+}
+.headers div{
+    border: 1.2px blue solid;
+    padding: 2px;
+}
+.items{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1.5px blue solid;
+    margin: 9px;
+    overflow-x: auto;
+}
+.items button{
+    padding: 12px 20px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: 1.5px blue solid;
+    color: white;
+    margin: 5px;
+}
+.gates{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1.5px blue solid;
+    margin: 9px;
+    overflow-x: auto;
+}
+.gates button{
+    padding: 12px 20px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: 1.5px blue solid;
+    color: white;
+    margin: 7px;
+}
+
+.shoparea{
+    height: 730px;
+    padding: 10px;
+    border: 2px solid blue;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    z-index: 1;
+    display: none;
+    overflow: scroll;
+}
+.shophead{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+}
+.shophead h3{
+    text-align: center;
+    font-size: 23px;
+}
+.shophead button{
+    padding: 2px 3px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: transparent;
+    border: 1px solid blue;
+    color: white;
+}
+.shop{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: auto;
+    gap: 15px;
+    padding: 10px;
+    border: 2px solid blue;
+}
+
+.shop div{
+    text-align:center;
+    border: 1.5px solid blue;
+    padding: 10px;
+    position: relative;
+    font-size: 0.7em;
+    
+    display: flex;
+    flex-direction: column;
+}
+.shop h4{
+    text-align: center;
+    padding: 5px;
+    font-size:17px;
+}
+.shop p{
+    flex-grow: 1;
+    margin: 3px;
+}
+.shop div button{
+    width: 100%;
+    margin-top: auto;
+    padding: 10px;
+    background-color: transparent;
+    border: 1.2px solid blue;
+    color: white;
+}
+
+.storearea{
+    height: 730px;
+    padding: 10px;
+    border: 2px solid blue;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    z-index: 1;
+    display: none;
+    width: 100%;
+    overflow: scroll;
+}
+.storehead{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+}
+.storehead h3{
+    text-align: center;
+    font-size: 23px;
+}
+.storehead button{
+    padding: 2px 3px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: transparent;
+    border: 1px solid blue;
+    color: white;
+}
+.store{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: auto;
+    gap: 15px;
+    padding: 10px;
+    border: 2px solid blue;
+}
+
+.store2,.store1{
+    text-align:center;
+    border: 1.5px solid blue;
+    padding: 10px;
+    position: relative;
+    font-size: 0.7em;
+    
+    display: flex;
+    flex-direction: column;
+}
+.store1 h4{
+    text-align: center;
+    padding: 5px;
+    font-size:17px;
+}
+.store2 p{
+    flex-grow: 1;
+    margin: 3px;
+}
+.store2 h4{
+    text-align: center;
+    padding: 5px;
+    font-size:17px;
+}
+.store1 p{
+    flex-grow: 1;
+    margin: 3px;
+}
+.store1 button{
+    width: 100%;
+    margin-top: auto;
+    padding: 10px;
+    background-color: transparent;
+    border: 1.2px solid blue;
+    color: white;
+}
+.store2 button{
+    width: 100%;
+    margin-top: auto;
+    padding: 10px;
+    background-color: transparent;
+    border: 1.2px solid blue;
+    color: white;
+}
+.log{
+    height: 175px;
+    overflow: scroll;
+    border: 1.6px blue solid;
+    margin: 9px;
+    padding: 15px;
+    font-size: 0.83em;
+    line-height: 1.7em;
+}
+.log ul{
+    list-style: none;
+}
